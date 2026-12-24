@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#000000">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prasun Bhattacharyay portfolio</title>
+<meta name="description" content="Prasun Bhattacharyay runs Meta ads, Google ads and social media for small businesses. See real campaign results and book a free 15-minute consultation.">
+<meta property="og:title" content="Prasun Bhattacharyay, digital marketer">
+<meta property="og:description" content="Meta ads, Google ads, social media and design for small businesses. Real campaign results inside.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/prasun.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--plum:#3f0255;--deep:#0b0b0b;--pink:#d826bd;--sun:#ffe04a;--dark:#160017;--ink:#fff;--soft:#d3c4db;--pale:#ffffff1b;--edge:#4d1044}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:radial-gradient(48vw 620px at 24% 330px,#3f0255,transparent) no-repeat,radial-gradient(46vw 700px at 88% 27%,#3f0255,transparent) no-repeat,radial-gradient(46vw 700px at 8% 52%,#3f0255,transparent) no-repeat,radial-gradient(46vw 700px at 90% 74%,#3f0255,transparent) no-repeat,radial-gradient(48vw 620px at 20% 95%,#3f0255,transparent) no-repeat,#000;color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p,ul,figure,blockquote,dl,dd{margin:0;padding:0}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;font-weight:700;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:700;text-wrap:balance;letter-spacing:-.015em}
+h3{font-size:20px;line-height:1.3;font-weight:600}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.band{padding:clamp(48px,7vw,92px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.lead{max-width:62ch;margin-top:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--sun);color:var(--dark)}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
+.btn:hover{filter:brightness(.94)}
+
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,18px);max-width:none}
+header b{font-weight:600}
+nav{display:flex;gap:4px}
+nav a{padding:10px 12px;text-decoration:none;font-size:15px}
+nav a:hover{text-decoration:underline}
+
+.hero{padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero p{margin:18px 0 26px;font-size:18px;max-width:46ch;color:#eadcf2}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero img{width:100%;align-self:end}
+
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);margin-top:36px;border-radius:20px;overflow:hidden}
+.top>*{padding:clamp(24px,4vw,44px)}
+.key{background:var(--sun);color:var(--dark)}
+.big{font-size:clamp(64px,9.4vw,118px);line-height:.95;font-weight:700;letter-spacing:-.04em}
+.key p{font-size:18px;max-width:34ch;margin-top:10px}
+.facts{background:var(--plum);color:#fff;display:grid;gap:18px;align-content:center}
+dt{color:#d9c5e4;font-size:15px}
+dd{font-size:26px;font-weight:600;line-height:1.2}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.two article{background:var(--pale);border:1px solid var(--edge);border-radius:20px;padding:clamp(22px,3vw,34px)}
+.two strong{display:block;font-size:clamp(40px,5vw,60px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 4px}
+.sub{margin:56px 0 0;font-size:26px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.three strong{font-size:clamp(34px,3.6vw,46px)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) 62px;gap:4px 12px;align-items:center;margin:16px 0}
+.cmp span{grid-column:1/-1}
+.cmp i{height:28px;border-radius:0 6px 6px 0;background:#8f7a9c}
+.cmp .win{background:var(--pink)}
+.cmp b{text-align:right;font-size:20px}
+.best{font-size:18px;margin-top:20px;max-width:70ch}
+.second{margin-top:20px}
+.second .key{background:var(--pale);color:var(--ink);border:1px solid var(--edge);border-radius:20px 0 0 20px}
+@media(max-width:760px){.second .key{border-radius:20px 20px 0 0}}
+.reach{margin-top:52px}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr) 64px;gap:14px;align-items:center;margin-top:12px}
+.row i{display:block;height:26px;border-radius:0 6px 6px 0;background:var(--pink)}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft);margin-top:20px;max-width:78ch}
+
+.serv ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:28px}
+.serv li{padding:22px 0;border-top:2px solid #7a2a91}
+.serv li p{margin-top:6px;color:var(--soft)}
+
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.head div{display:flex;gap:8px}
+.head button{width:48px;height:48px;border-radius:50%;border:2px solid #ffffff80;background:none;color:#fff;font:600 20px Poppins,sans-serif;cursor:pointer}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-bottom:14px}
+.reel img{flex:0 0 min(290px,74vw);width:min(290px,74vw);aspect-ratio:1;object-fit:cover;border-radius:12px;scroll-snap-align:start}
+
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.vids a{text-decoration:none;font-weight:600}
+.vids img{border-radius:14px;margin-bottom:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.vids a:hover{text-decoration:underline}
+.quotes{columns:2;column-gap:48px;margin-top:44px}
+.quotes figure{break-inside:avoid;padding:20px 0;border-top:1px solid #5b2b6b}
+.quotes figcaption{margin-top:8px;font-size:15px;color:var(--soft)}
+
+.about .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.about img{border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:left}
+.about p{margin-top:16px;max-width:62ch}
+
+.talk .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px)}
+.talk p{margin-top:14px;max-width:48ch}
+.ways{list-style:none;margin-top:24px}
+.ways a{display:inline-block;padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+form{background:var(--pale);border:1px solid var(--edge);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:500}
+input,select,textarea{font:16px Poppins,sans-serif;color:var(--ink);background:#150a1b;border:1.5px solid #9a83a6;border-radius:10px;padding:11px 12px;width:100%;min-height:48px}
+form small{font-size:14px;color:var(--soft)}
+footer{background:var(--deep);color:#eadcf2;padding:28px max(5vw,18px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:760px){
+ .hero .in,.top,.two,.about .in,.talk .in{grid-template-columns:minmax(0,1fr)}
+ .hero img{max-width:440px;margin:auto}
+ .quotes{columns:1}
+ nav a{padding:10px 7px;font-size:14px}
+ header b{display:none}
+ header .in{justify-content:center}
+ .row{grid-template-columns:minmax(0,1fr) 56px;gap:4px 10px}
+ .row span{grid-column:1/-1}
+}
+@media(max-width:1000px) and (min-width:761px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.serv ul,.vids{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Prasun Bhattacharyay</b>
+<nav aria-label="Main"><a href="#results">Results</a><a href="#services">Services</a><a href="#designs">Designs</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<section class="band hero"><div class="in">
+ <div>
+  <h1>I get customers to message your business.</h1>
+  <p>I’m Prasun Bhattacharyay, a digital marketer. I run Meta ads, Google ads and social media for small businesses, and I judge my work by what each enquiry costs you.</p>
+  <div class="acts"><a class="btn" href="https://wa.me/917047203802">WhatsApp me</a><a class="btn line" href="#results">See results</a></div>
+ </div>
+ <img src="img/prasun.png" width="680" height="546" alt="Prasun Bhattacharyay, surrounded by labels for the social platforms he works on">
+</div></section>
+
+<section class="band res" id="results"><div class="in">
+ <h2>What the ads brought in</h2>
+ <p class="lead">Figures come from Meta Ads Manager, Google Ads and the clients’ Instagram dashboards.</p>
+ <div class="top">
+  <div class="key"><h3>Subhash Kartik, English communication coach</h3><div class="big">13,059</div><p>tracked purchases from the 10 largest Meta campaigns, October 2025 to December 2026.</p></div>
+  <dl class="facts">
+   <div><dt>Average cost per purchase</dt><dd>₹443</dd></div>
+   <div><dt>Spend on these 10 campaigns</dt><dd>₹57.8 lakh</dd></div>
+   <div><dt>Whole ad account</dt><dd>₹1.08 crore spent, 2.08 crore people reached</dd></div>
+  </dl>
+ </div>
+ <p class="best">The lowest-cost campaign of the ten brought 1,316 purchases at ₹348 each. The biggest brought 2,201 at ₹415.</p>
+
+ <h3 class="sub">Healthcare campaign</h3>
+ <div class="top second">
+  <div class="key"><h3>Cancer care doctor, Madhya Pradesh</h3><div class="big">311</div><p>patient conversations from Meta ads between 1 November and 23 December 2026.</p></div>
+  <dl class="facts">
+   <div><dt>Average cost per conversation</dt><dd>₹96.23</dd></div>
+   <div><dt>Spend on patient ads</dt><dd>₹29,927</dd></div>
+   <div><dt>Hiring ad, run separately</dt><dd>42 form leads at ₹6.06</dd></div>
+  </dl>
+ </div>
+ <div class="two">
+  <article><h3>Cost fell after new ads started</h3>
+   <div class="cmp"><span>1–9 December</span><i style="width:100%"></i><b>₹159</b><span>10–23 December</span><i class="win" style="width:60.4%"></i><b>₹96</b></div>
+   <p>Conversations from the main video had become costly. New mouth cancer ads started around 10 December, and the average cost dropped by 39%.</p></article>
+  <article><h3>Hindi images beat videos</h3>
+   <div class="cmp"><span>Breast cancer videos</span><i style="width:100%"></i><b>₹182</b><span>Hindi images</span><i class="win" style="width:47.3%"></i><b>₹86</b></div>
+   <p>For breast cancer awareness, simple Hindi images brought conversations at less than half the cost of videos.</p></article>
+ </div>
+
+ <h3 class="sub">More client campaigns</h3>
+ <div class="two three">
+  <article><h3>Cake Emporium, Delhi bakery</h3><strong>870 chats</strong><p>One Meta campaign from June 2023, at ₹25.77 per conversation on ₹22,423 of spend. It reached 2,43,522 people.</p></article>
+  <article><h3>Hello Money India, credit cards and loans</h3><strong>673 leads</strong><p>From Facebook lead forms in 2023, at ₹6.07 each on ₹4,085.74 of spend.</p></article>
+  <article><h3>Deezy Vaasdev, IT company</h3><strong>218 chats</strong><p>From August 2023, at ₹29.16 per conversation on ₹6,355.89 of spend.</p></article>
+  <article><h3>Artredis, travel guide</h3><strong>+112% reach</strong><p>Instagram reach grew to 63.9K in 30 days in 2023. Engaged accounts rose 122% and followers 11.1%.</p></article>
+  <article><h3>Meta messaging campaign</h3><strong>122 chats</strong><p>At ₹10.95 per conversation on ₹1,335.80 of spend, September 2023.</p></article>
+  <article><h3>Google video campaign</h3><strong>17.1K views</strong><p>At ₹0.37 per view from 301K impressions, 2–15 September 2023.</p></article>
+ </div>
+
+ <div class="reach">
+  <h3>Instagram accounts reached in 30 days</h3>
+  <div id="bars"></div>
+ </div>
+ <p class="note">Subhash Kartik’s purchases are counted by Meta’s conversion tracking, and account totals are for December 2023 to 24 December 2026. The healthcare costs are for patient ads only; the hiring ad is counted separately. In the 2023 work, campaign totals run from each campaign’s start to mid-September, and Instagram reach is for the 30 days to mid-September and can include ads. Results differ by business, offer and budget.</p>
+</div></section>
+
+
+<section class="band serv" id="services"><div class="in">
+ <h2>What I can do for you</h2>
+ <ul>
+  <li><h3>Meta and Google ads</h3><p>Campaign setup, audiences, ad copy, budgets and weekly checks on what each lead costs.</p></li>
+  <li><h3>Social media management</h3><p>A monthly content plan, posting and page growth for Instagram, Facebook, YouTube and LinkedIn.</p></li>
+  <li><h3>Canva design</h3><p>Posts, ad images and offers that are clear on a small phone screen.</p></li>
+  <li><h3>Free 15-minute consultation</h3><p>We look at where your business stands online and what to fix first. No cost and no commitment.</p></li>
+ </ul>
+</div></section>
+
+<section class="band work" id="designs"><div class="in">
+ <div class="head"><h2>Designs made in Canva</h2><div><button id="prev" aria-label="Previous designs">←</button><button id="next" aria-label="Next designs">→</button></div></div>
+ <div class="reel" id="reel" tabindex="0" aria-label="Design samples"></div>
+</div></section>
+
+<section class="band say" id="clients"><div class="in">
+ <h2>What clients say</h2>
+ <div class="vids">
+  <a href="https://www.youtube.com/watch?v=iQnAkqmyXmM"><img src="img/video-anjali.jpg" alt="Video testimonial from Anjali Pandey Giri" loading="lazy">Anjali Pandey Giri</a>
+  <a href="https://www.youtube.com/watch?v=MBgJWeQZohc"><img src="img/video-irina.jpg" alt="Video testimonial from Irina Mladenova" loading="lazy">Irina Mladenova</a>
+  <a href="https://www.youtube.com/watch?v=G_IEFDhcJEg"><img src="img/video-tanuj.jpg" alt="Video testimonial from Tanuj Goswami" loading="lazy">Tanuj Goswami</a>
+ </div>
+ <div class="quotes">
+  <figure><blockquote>“We got very good quality of work in very low cost. We are regularly in touch with him.”</blockquote><figcaption>Shilpi Sharma, CEO, MakeupAura</figcaption></figure>
+  <figure><blockquote>“He is calm, patient and has an expertise to handle everything in stipulated time.”</blockquote><figcaption>Deepak Arora, The Money Trunk</figcaption></figure>
+  <figure><blockquote>“Your marketing skills, knowledge and ideas are very useful for our company.”</blockquote><figcaption>Deeksha Thakur</figcaption></figure>
+  <figure><blockquote>“From performance to branding marketing, he just played an awesome role.”</blockquote><figcaption>Dipanjan Dev, Neurotherapy Nirogalaya</figcaption></figure>
+  <figure><blockquote>“He is highly recommended! He is doing good work!”</blockquote><figcaption>Ranjit Gohal, Digital Layout</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band about" id="about"><div class="in">
+ <img src="img/about.jpg" alt="Prasun standing beside a rocky river" loading="lazy">
+ <div><h2>Engineer by degree, marketer by choice</h2>
+  <p>I trained as an engineer and started in marketing as a content writer, spending four hours a day learning how online marketing works.</p>
+  <p>My first real test was my uncle’s food business. Growing it online taught me what people respond to and why they come back.</p>
+  <p>I then joined a growing digital marketing agency, took a full digital marketing course and practised every lesson on live client work. Today I work with several brands as a marketing manager and ads specialist.</p>
+  <p>I also use AI tools to save time, so more of it goes into your campaigns.</p></div>
+</div></section>
+
+<section class="band talk" id="contact"><div class="in">
+ <div><h2>Tell me what you want more of</h2>
+  <p>Calls, bookings, orders or followers: send a short note and we can start with a free 15-minute consultation.</p>
+  <ul class="ways"><li><a href="tel:+917047203802">+91 70472 03802</a></li><li><a href="mailto:theknightmarketer@gmail.com">theknightmarketer@gmail.com</a></li><li><a href="https://www.linkedin.com/in/prasun-bhattacharyay-9997a3134/">LinkedIn profile</a></li></ul></div>
+ <form id="form">
+  <label for="who">Your name<input id="who" autocomplete="name"></label>
+  <label for="biz">Your business<input id="biz" autocomplete="organization"></label>
+  <label for="need">What do you need?<select id="need"><option>Meta or Google ads</option><option>Social media management</option><option>Canva design</option><option>Free consultation</option></select></label>
+  <label for="msg">Anything else<textarea id="msg" rows="3"></textarea></label>
+  <a class="btn" id="send" href="https://wa.me/917047203802">Open in WhatsApp</a>
+  <small>This opens WhatsApp with your message ready. You press send there.</small>
+ </form>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 Prasun Bhattacharyay</span><a href="/privacy">Privacy</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const reach=[['Anjali’s Bake Affair',714],['Tuku, grocery app',104],['Cake Emporium',64.6],['Artredis, travel',63.9],['BLU Clinics, London',26],['Deezy Vaasdev',16]];
+$('bars').innerHTML=reach.map(([n,v])=>`<div class="row"><span>${n}</span><i style="width:${v/7.14}%"></i><b>${Math.round(v)}K</b></div>`).join('');
+const art=['Yellow taxi post about social media','Graphic design service post','Hanger post asking about business online','Post asking if digital marketing is a waste of money','Alarm clock post about saving time','Stay ahead in digital race post','Social media post with a man meditating on a cloud','Chef post about social media marketing','Credit card offer for a finance client','Loan funding post for a finance client'];
+$('reel').innerHTML=art.map((t,i)=>`<img src="img/design-${i+1}.jpg" alt="${t}" loading="lazy" width="560" height="560">`).join('');
+const go=d=>$('reel').scrollBy({left:d*306,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+const link=()=>{const w=$('who').value.trim(),b=$('biz').value.trim(),m=$('msg').value.trim();
+ $('send').href='https://wa.me/917047203802?text='+encodeURIComponent(`Hi Prasun${w?', I’m '+w:''}${b?' from '+b:''}. I need help with: ${$('need').value}.${m?' '+m:''}`)};
+$('form').addEventListener('input',link);$('form').addEventListener('submit',e=>e.preventDefault());link();
+}
+</script>
+</body>
+</html>
